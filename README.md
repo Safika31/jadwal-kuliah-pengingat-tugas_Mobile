@@ -3,6 +3,7 @@
 Proyek mata kuliah Mobile Programming (Kotlin, Android Studio, Jetpack Compose).
 
 **Mata kuliah:** Mobile Programming, Teknik Informatika, UIN Maulana Malik Ibrahim Malang
+
 **Anggota:** Nurul Safika (240605110213), Arin Tresna Penggalih (240605110001), Herlinda Agustina (240605110215)
 
 ## Nilai Utama
